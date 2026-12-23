@@ -1,0 +1,742 @@
+czone,name,largest_county,state
+100,"Sullivan, TN",Sullivan County,TN
+200,"Sevier, TN",Sevier County,TN
+301,"Claiborne, TN",Claiborne County,TN
+302,Knoxville,Knox County,TN
+401,"Forsyth, NC",Forsyth County,NC
+402,"Henry, VA",Henry County,VA
+500,Greensboro,Guilford County,NC
+601,"Wilkes, NC",Wilkes County,NC
+602,"Carroll, VA",Carroll County,VA
+700,"Spartanburg, SC",Spartanburg County,SC
+800,"Gaston, NC",Gaston County,NC
+900,Charlotte,Mecklenburg County,NC
+1001,"Watauga, NC",Watauga County,NC
+1002,"Burke, NC",Burke County,NC
+1100,"Iredell, NC",Iredell County,NC
+1201,"Macon, NC",Macon County,NC
+1202,"Jackson, NC",Jackson County,NC
+1203,Asheville,Buncombe County,NC
+1204,"Cherokee, NC",Cherokee County,NC
+1301,"Chesterfield, SC",Chesterfield County,SC
+1302,"Horry, SC",Horry County,SC
+1400,"Cumberland, NC",Cumberland County,NC
+1500,"New Hanover, NC",New Hanover County,NC
+1600,"Nash, NC",Nash County,NC
+1701,Raleigh,Wake County,NC
+1702,"Vance, NC",Vance County,NC
+1800,"Wayne, NC",Wayne County,NC
+1900,"Onslow, NC",Onslow County,NC
+2000,Virginia Beach,Virginia Beach city,VA
+2100,"Beaufort, NC",Beaufort County,NC
+2200,"Halifax, VA",Halifax County,VA
+2300,"Bedford, VA",Bedford County,VA
+2400,Richmond,Chesterfield County,VA
+2500,"Newport News, VA",Newport News city,VA
+2600,"Halifax, NC",Halifax County,NC
+2700,"Harrison, MS",Harrison County,MS
+2800,"Jones, MS",Jones County,MS
+2900,"Forrest, MS",Forrest County,MS
+3001,"Attala, MS",Attala County,MS
+3002,"Yazoo, MS",Yazoo County,MS
+3003,"Hinds, MS",Hinds County,MS
+3101,"Pike, MS",Pike County,MS
+3102,"Lincoln, MS",Lincoln County,MS
+3201,"LaSalle, LA",LaSalle Parish,LA
+3202,"Adams, MS",Adams County,MS
+3203,"Warren, MS",Warren County,MS
+3300,New Orleans,Jefferson Parish,LA
+3400,"Terrebonne, LA",Terrebonne Parish,LA
+3500,Baton Rouge,East Baton Rouge Parish,LA
+3600,"Rapides, LA",Rapides Parish,LA
+3700,"Calcasieu, LA",Calcasieu Parish,LA
+3800,"Lafayette, LA",Lafayette Parish,LA
+3901,"Ouachita, LA",Ouachita Parish,LA
+3902,"West Carroll, LA",West Carroll Parish,LA
+4001,"Columbia, AR",Columbia County,AR
+4002,"Caddo, LA",Caddo Parish,LA
+4003,"Lincoln, LA",Lincoln Parish,LA
+4004,"Sabine, LA",Sabine Parish,LA
+4101,"Ashley, AR",Ashley County,AR
+4102,"Jefferson, AR",Jefferson County,AR
+4103,"Union, AR",Union County,AR
+4200,Little Rock,Pulaski County,AR
+4301,"Arkansas, AR",Arkansas County,AR
+4302,"White, AR",White County,AR
+4401,"Laurel, KY",Laurel County,KY
+4402,"Madison, KY",Madison County,KY
+4501,"Morgan, KY",Morgan County,KY
+4502,"Perry, KY",Perry County,KY
+4601,"Taylor, KY",Taylor County,KY
+4602,"Pulaski, KY",Pulaski County,KY
+4701,"Leflore, MS",Leflore County,MS
+4702,"Lafayette, MS",Lafayette County,MS
+4800,"Washington, MS",Washington County,MS
+4901,"Madison, TN",Madison County,TN
+4902,"Dyer, TN",Dyer County,TN
+4903,"Henderson, TN",Henderson County,TN
+5000,"Lee, MS",Lee County,MS
+5100,"Alcorn, MS",Alcorn County,MS
+5201,"Union, MS",Union County,MS
+5202,Memphis,Shelby County,TN
+5300,"Crittenden, AR",Crittenden County,AR
+5401,"Warren, KY",Warren County,KY
+5402,"Barren, KY",Barren County,KY
+5500,"Maury, TN",Maury County,TN
+5600,Nashville,Davidson County,TN
+5700,"Coffee, TN",Coffee County,TN
+5800,"Dickson, TN",Dickson County,TN
+5900,"Montgomery, TN",Montgomery County,TN
+6000,"Madison, AL",Madison County,AL
+6100,"Etowah, AL",Etowah County,AL
+6200,"Lauderdale, AL",Lauderdale County,AL
+6301,"Warren, TN",Warren County,TN
+6302,"Putnam, TN",Putnam County,TN
+6401,"Hamilton, TN",Hamilton County,TN
+6402,"Cumberland, TN",Cumberland County,TN
+6501,"Gilmer, GA",Gilmer County,GA
+6502,"Bradley, TN",Bradley County,TN
+6600,"Bartow, GA",Bartow County,GA
+6700,Tampa,Hillsborough County,FL
+6800,"Polk, FL",Polk County,FL
+6900,"Sarasota, FL",Sarasota County,FL
+7000,Miami,Miami-Dade County,FL
+7100,West Palm Beach,Palm Beach County,FL
+7200,"Lee, FL",Lee County,FL
+7300,"Brevard, FL",Brevard County,FL
+7400,Orlando,Orange County,FL
+7500,"Volusia, FL",Volusia County,FL
+7600,Jacksonville,Duval County,FL
+7700,"Columbia, FL",Columbia County,FL
+7800,"Marion, FL",Marion County,FL
+7900,"Alachua, FL",Alachua County,FL
+8000,"Sumter, SC",Sumter County,SC
+8100,"Richland, SC",Richland County,SC
+8201,"Barnwell, SC",Barnwell County,SC
+8202,Charleston SC,Charleston County,SC
+8300,Greenville SC,Greenville County,SC
+8401,"Richmond, GA",Richmond County,GA
+8402,"Greene, GA",Greene County,GA
+8501,"Ben Hill, GA",Ben Hill County,GA
+8502,"Crisp, GA",Crisp County,GA
+8503,"Lowndes, GA",Lowndes County,GA
+8601,"Coffee, GA",Coffee County,GA
+8602,"Glynn, GA",Glynn County,GA
+8701,"Liberty, GA",Liberty County,GA
+8702,"Bulloch, GA",Bulloch County,GA
+8800,"Chatham, GA",Chatham County,GA
+8900,"Houston, GA",Houston County,GA
+9001,"Toombs, GA",Toombs County,GA
+9002,"Baldwin, GA",Baldwin County,GA
+9003,"Laurens, GA",Laurens County,GA
+9100,Atlanta,Fulton County,GA
+9200,"Spalding, GA",Spalding County,GA
+9301,"Clarke, GA",Clarke County,GA
+9302,"Stephens, GA",Stephens County,GA
+9400,"Hall, GA",Hall County,GA
+9500,"Talladega, AL",Talladega County,AL
+9600,"Coweta, GA",Coweta County,GA
+9701,"Muscogee, GA",Muscogee County,GA
+9702,"Sumter, GA",Sumter County,GA
+9800,"Lee, AL",Lee County,AL
+9900,"Leon, FL",Leon County,FL
+10000,"Bay, FL",Bay County,FL
+10101,"Decatur, GA",Decatur County,GA
+10102,"Thomas, GA",Thomas County,GA
+10200,"Dougherty, GA",Dougherty County,GA
+10301,"Barbour, AL",Barbour County,AL
+10302,"Houston, AL",Houston County,AL
+10400,"Lauderdale, MS",Lauderdale County,MS
+10501,"Lowndes, MS",Lowndes County,MS
+10502,"Oktibbeha, MS",Oktibbeha County,MS
+10600,"Walker, AL",Walker County,AL
+10700,Birmingham,Jefferson County,AL
+10801,"Tuscaloosa, AL",Tuscaloosa County,AL
+10802,"Marengo, AL",Marengo County,AL
+10900,"Escambia, FL",Escambia County,FL
+11001,"Mobile, AL",Mobile County,AL
+11002,"Escambia, AL",Escambia County,AL
+11101,"Montgomery, AL",Montgomery County,AL
+11102,"Covington, AL",Covington County,AL
+11201,"Mercer, WV",Mercer County,WV
+11202,"Wyoming, WV",Wyoming County,WV
+11203,"Wise, VA",Wise County,VA
+11301,"Stafford, VA",Stafford County,VA
+11302,Baltimore,Baltimore County,MD
+11303,"Westmoreland, VA",Westmoreland County,VA
+11304,Washington DC,Fairfax County,VA
+11401,"Marquette, MI",Marquette County,MI
+11402,"Marinette, WI",Marinette County,WI
+11403,"Chippewa, MI",Chippewa County,MI
+11500,"Jackson, MI",Jackson County,MI
+11600,Detroit,Wayne County,MI
+11700,"Ingham, MI",Ingham County,MI
+11800,"Isabella, MI",Isabella County,MI
+11900,"Saginaw, MI",Saginaw County,MI
+12001,"Mecosta, MI",Mecosta County,MI
+12002,"Mason, MI",Mason County,MI
+12100,"Kalamazoo, MI",Kalamazoo County,MI
+12200,Grand Rapids,Kent County,MI
+12301,"Grand Traverse, MI",Grand Traverse County,MI
+12302,"Emmet, MI",Emmet County,MI
+12401,"Alpena, MI",Alpena County,MI
+12402,"Otsego, MI",Otsego County,MI
+12501,Dayton,Montgomery County,OH
+12502,"Highland, OH",Highland County,OH
+12600,"Wayne, IN",Wayne County,IN
+12701,Cincinnati,Hamilton County,OH
+12702,"Mason, KY",Mason County,KY
+12800,"Dearborn, IN",Dearborn County,IN
+12901,"Fayette, KY",Fayette County,KY
+12902,"Montgomery, KY",Montgomery County,KY
+12903,"Boyle, KY",Boyle County,KY
+13000,"Hardin, KY",Hardin County,KY
+13101,Louisville,Jefferson County,KY
+13102,"Jefferson, IN",Jefferson County,IN
+13103,"Nelson, KY",Nelson County,KY
+13200,"Daviess, KY",Daviess County,KY
+13300,"Hancock, OH",Hancock County,OH
+13400,"Allen, OH",Allen County,OH
+13501,Toledo,Lucas County,OH
+13502,"Defiance, OH",Defiance County,OH
+13600,"St. Joseph, IN",St. Joseph County,IN
+13700,"Elkhart, IN",Elkhart County,IN
+13800,"Kosciusko, IN",Kosciusko County,IN
+13900,"Howard, IN",Howard County,IN
+14000,"Madison, IN",Madison County,IN
+14100,"Allen, IN",Allen County,IN
+14200,Indianapolis,Marion County,IN
+14300,"Bartholomew, IN",Bartholomew County,IN
+14400,"Vigo, IN",Vigo County,IN
+14500,"Tippecanoe, IN",Tippecanoe County,IN
+14600,"Monroe, IN",Monroe County,IN
+14700,"Vanderburgh, IN",Vanderburgh County,IN
+14801,"Wayne, IL",Wayne County,IL
+14802,"Knox, IN",Knox County,IN
+14900,"Lake, IN",Lake County,IN
+15000,"Stark, OH",Stark County,OH
+15100,"Lorain, OH",Lorain County,OH
+15200,Cleveland,Cuyahoga County,OH
+15300,"Wood, WV",Wood County,WV
+15400,"Muskingum, OH",Muskingum County,OH
+15500,"Jefferson, OH",Jefferson County,OH
+15600,"Belmont, OH",Belmont County,OH
+15700,"Ross, OH",Ross County,OH
+15800,"Athens, OH",Athens County,OH
+15900,Columbus OH,Franklin County,OH
+16000,"Richland, OH",Richland County,OH
+16100,"Centre, PA",Centre County,PA
+16200,"Cambria, PA",Cambria County,PA
+16300,Pittsburgh,Allegheny County,PA
+16400,Youngstown,Mahoning County,OH
+16500,"Erie, PA",Erie County,PA
+16600,"Roanoke, VA",Roanoke city,VA
+16701,"Randolph, WV",Randolph County,WV
+16702,"Monongalia, WV",Monongalia County,WV
+16703,"Upshur, WV",Upshur County,WV
+16801,"Raleigh, WV",Raleigh County,WV
+16802,"Nicholas, WV",Nicholas County,WV
+16901,"Kanawha, WV",Kanawha County,WV
+16902,"Roane, WV",Roane County,WV
+17000,"Pike, KY",Pike County,KY
+17100,"Cabell, WV",Cabell County,WV
+17200,"Rockingham, VA",Rockingham County,VA
+17300,"Augusta, VA",Augusta County,VA
+17400,"Franklin, PA",Franklin County,PA
+17501,"Allegany, MD",Allegany County,MD
+17502,"Frederick, VA",Frederick County,VA
+17600,"Albemarle, VA",Albemarle County,VA
+17700,Syracuse,Onondaga County,NY
+17800,"Otsego, NY",Otsego County,NY
+17900,"Broome, NY",Broome County,NY
+18000,Buffalo,Erie County,NY
+18100,"Tompkins, NY",Tompkins County,NY
+18201,"Cattaraugus, NY",Cattaraugus County,NY
+18202,"Elk, PA",Elk County,PA
+18300,"Jefferson, NY",Jefferson County,NY
+18400,"Clinton, NY",Clinton County,NY
+18500,"Fulton, NY",Fulton County,NY
+18600,Albany,Albany County,NY
+18700,"Northumberland, PA",Northumberland County,PA
+18800,"Luzerne, PA",Luzerne County,PA
+18900,"Lycoming, PA",Lycoming County,PA
+19000,"Lehigh, PA",Lehigh County,PA
+19100,"Lancaster, PA",Lancaster County,PA
+19200,"York, PA",York County,PA
+19300,"Orange, NY",Orange County,NY
+19400,New York,Kings County,NY
+19500,"Monmouth, NJ",Monmouth County,NJ
+19600,Newark,Bergen County,NJ
+19700,Philadelphia,Philadelphia County,PA
+19800,"New Castle, DE",New Castle County,DE
+19901,"Sussex, DE",Sussex County,DE
+19902,"Queen Anne's, MD",Queen Anne's County,MD
+19903,"Accomack, VA",Accomack County,VA
+20001,"Penobscot, ME",Penobscot County,ME
+20002,"Washington, ME",Washington County,ME
+20003,"Aroostook, ME",Aroostook County,ME
+20100,"Cumberland, ME",Cumberland County,ME
+20200,"Chittenden, VT",Chittenden County,VT
+20301,"Coos, NH",Coos County,NH
+20302,"Grafton, NH",Grafton County,NH
+20401,Providence,Providence County,RI
+20402,"Nantucket, MA",Nantucket County,MA
+20403,"Dukes, MA",Dukes County,MA
+20500,Boston,Middlesex County,MA
+20600,Manchester NH,Hillsborough County,NH
+20700,"Cheshire, NH",Cheshire County,NH
+20800,"Hampden, MA",Hampden County,MA
+20901,Bridgeport,Fairfield County,CT
+20902,"Berkshire, MA",Berkshire County,MA
+21001,"Bayfield, WI",Bayfield County,WI
+21002,"Houghton, MI",Houghton County,MI
+21003,"Gogebic, MI",Gogebic County,MI
+21004,"Oneida, WI",Oneida County,WI
+21101,"Barron, WI",Barron County,WI
+21102,"Polk, WI",Polk County,WI
+21201,"McLeod, MN",McLeod County,MN
+21202,"Redwood, MN",Redwood County,MN
+21301,"Blue Earth, MN",Blue Earth County,MN
+21302,"Rice, MN",Rice County,MN
+21400,"Stearns, MN",Stearns County,MN
+21501,Minneapolis,Hennepin County,MN
+21502,"Pine, MN",Pine County,MN
+21600,"Crow Wing, MN",Crow Wing County,MN
+21701,"Olmsted, MN",Olmsted County,MN
+21702,"Mower, MN",Mower County,MN
+21801,"Cerro Gordo, IA",Cerro Gordo County,IA
+21802,"Winneshiek, IA",Winneshiek County,IA
+21900,"Marshall, IA",Marshall County,IA
+22001,"Black Hawk, IA",Black Hawk County,IA
+22002,"Hardin, IA",Hardin County,IA
+22100,"Johnson, IA",Johnson County,IA
+22200,"Linn, IA",Linn County,IA
+22300,"Wapello, IA",Wapello County,IA
+22400,"Sheboygan, WI",Sheboygan County,WI
+22500,"Outagamie, WI",Outagamie County,WI
+22601,"Brown, WI",Brown County,WI
+22602,"Shawano, WI",Shawano County,WI
+22700,"Marathon, WI",Marathon County,WI
+22800,"Eau Claire, WI",Eau Claire County,WI
+22900,"La Crosse, WI",La Crosse County,WI
+23000,"Grant, WI",Grant County,WI
+23100,Madison,Dane County,WI
+23200,"Dubuque, IA",Dubuque County,IA
+23301,"Coles, IL",Coles County,IL
+23302,"Effingham, IL",Effingham County,IL
+23400,"McLean, IL",McLean County,IL
+23500,"Champaign, IL",Champaign County,IL
+23600,"Des Moines, IA",Des Moines County,IA
+23700,"Knox, IL",Knox County,IL
+23801,"Scott, IA",Scott County,IA
+23802,"Clinton, IA",Clinton County,IA
+23900,"Peoria, IL",Peoria County,IL
+24000,"Racine, WI",Racine County,WI
+24100,Milwaukee,Milwaukee County,WI
+24200,"Kankakee, IL",Kankakee County,IL
+24300,Chicago,Cook County,IL
+24400,"Winnebago, IL",Winnebago County,IL
+24500,"Pulaski, MO",Pulaski County,MO
+24600,"St. Francois, MO",St. Francois County,MO
+24701,St. Louis,St. Louis County,MO
+24702,"Audrain, MO",Audrain County,MO
+24801,"Morgan, IL",Morgan County,IL
+24802,"Sangamon, IL",Sangamon County,IL
+24900,"Madison, IL",Madison County,IL
+25000,"Adams, IL",Adams County,IL
+25101,"Baxter, AR",Baxter County,AR
+25102,"Howell, MO",Howell County,MO
+25103,"Boone, AR",Boone County,AR
+25104,"Cleburne, AR",Cleburne County,AR
+25105,"Independence, AR",Independence County,AR
+25200,"Hopkins, KY",Hopkins County,KY
+25300,"Graves, KY",Graves County,KY
+25401,"McCracken, KY",McCracken County,KY
+25402,"Calloway, KY",Calloway County,KY
+25500,"Marion, IL",Marion County,IL
+25601,"Williamson, IL",Williamson County,IL
+25602,"Saline, IL",Saline County,IL
+25701,"Cape Girardeau, MO",Cape Girardeau County,MO
+25702,"Butler, MO",Butler County,MO
+25800,"Mississippi, AR",Mississippi County,AR
+25900,"Craighead, AR",Craighead County,AR
+26001,"Roseau, MN",Roseau County,MN
+26002,"St. Louis, MN",St. Louis County,MN
+26003,"Cook, MN",Cook County,MN
+26004,"Koochiching, MN",Koochiching County,MN
+26101,"Randolph, MO",Randolph County,MO
+26102,"Saline, MO",Saline County,MO
+26103,"Linn, MO",Linn County,MO
+26104,"Grundy, MO",Grundy County,MO
+26105,"Sullivan, MO",Sullivan County,MO
+26106,"Appanoose, IA",Appanoose County,IA
+26107,"Adair, MO",Adair County,MO
+26201,"Burleigh, ND",Burleigh County,ND
+26202,"Grant, ND",Grant County,ND
+26203,"Emmons, ND",Emmons County,ND
+26204,"Kidder, ND",Kidder County,ND
+26301,"Ramsey, ND",Ramsey County,ND
+26302,"Foster, ND",Foster County,ND
+26303,"Rolette, ND",Rolette County,ND
+26304,"Ward, ND",Ward County,ND
+26305,"Pierce, ND",Pierce County,ND
+26401,"Carter, MT",Carter County,MT
+26402,"Fallon, MT",Fallon County,MT
+26403,"Bowman, ND",Bowman County,ND
+26404,"Perkins, SD",Perkins County,SD
+26405,"Daniels, MT",Daniels County,MT
+26406,"Roosevelt, MT",Roosevelt County,MT
+26407,"Sheridan, MT",Sheridan County,MT
+26408,"Valley, MT",Valley County,MT
+26409,"Dawson, MT",Dawson County,MT
+26410,"Stark, ND",Stark County,ND
+26411,"McKenzie, ND",McKenzie County,ND
+26412,"Williams, ND",Williams County,ND
+26501,"Brookings, SD",Brookings County,SD
+26502,"Lake, SD",Lake County,SD
+26503,"Minnehaha, SD",Minnehaha County,SD
+26504,"Codington, SD",Codington County,SD
+26601,"Grant, SD",Grant County,SD
+26602,"Roberts, SD",Roberts County,SD
+26603,"Corson, SD",Corson County,SD
+26604,"Walworth, SD",Walworth County,SD
+26605,"Brown, SD",Brown County,SD
+26701,"Beltrami, MN",Beltrami County,MN
+26702,"Walsh, ND",Walsh County,ND
+26703,"Pennington, MN",Pennington County,MN
+26704,"Grand Forks, ND",Grand Forks County,ND
+26801,"Cass, ND",Cass County,ND
+26802,"Ransom, ND",Ransom County,ND
+26803,"Stutsman, ND",Stutsman County,ND
+26804,"Griggs, ND",Griggs County,ND
+26901,"Otter Tail, MN",Otter Tail County,MN
+26902,"Morrison, MN",Morrison County,MN
+27001,"Holt, NE",Holt County,NE
+27002,"Valley, NE",Valley County,NE
+27003,"Brown, NE",Brown County,NE
+27004,"Tripp, SD",Tripp County,SD
+27005,"Yankton, SD",Yankton County,SD
+27006,"Davison, SD",Davison County,SD
+27007,"Beadle, SD",Beadle County,SD
+27008,"Charles Mix, SD",Charles Mix County,SD
+27009,"Brule, SD",Brule County,SD
+27010,"Hand, SD",Hand County,SD
+27011,"Hughes, SD",Hughes County,SD
+27012,"Potter, SD",Potter County,SD
+27101,"Kandiyohi, MN",Kandiyohi County,MN
+27102,"Lyon, MN",Lyon County,MN
+27201,"Sioux, IA",Sioux County,IA
+27202,"Nobles, MN",Nobles County,MN
+27301,"Dickinson, IA",Dickinson County,IA
+27302,"Martin, MN",Martin County,MN
+27401,"Buena Vista, IA",Buena Vista County,IA
+27402,"Webster, IA",Webster County,IA
+27501,Des Moines,Polk County,IA
+27502,"Union, IA",Union County,IA
+27503,"Cass, IA",Cass County,IA
+27504,"Carroll, IA",Carroll County,IA
+27601,"Pennington, SD",Pennington County,SD
+27602,"Dewey, SD",Dewey County,SD
+27603,"Jackson, SD",Jackson County,SD
+27604,"Jones, SD",Jones County,SD
+27605,"Todd, SD",Todd County,SD
+27701,"Scotts Bluff, NE",Scotts Bluff County,NE
+27702,"Laramie, WY",Laramie County,WY
+27703,"Goshen, WY",Goshen County,WY
+27704,"Oglala Lakota, SD",Oglala Lakota County,SD
+27801,"Madison, NE",Madison County,NE
+27802,"Platte, NE",Platte County,NE
+27901,"Adams, NE",Adams County,NE
+27902,"York, NE",York County,NE
+27903,"Hall, NE",Hall County,NE
+28001,"Woodbury, IA",Woodbury County,IA
+28002,"Cuming, NE",Cuming County,NE
+28101,"Lancaster, NE",Lancaster County,NE
+28102,"Otoe, NE",Otoe County,NE
+28201,"Page, IA",Page County,IA
+28202,Omaha,Douglas County,NE
+28301,"Logan, CO",Logan County,CO
+28302,"Keith, NE",Keith County,NE
+28303,"Garden, NE",Garden County,NE
+28304,"Cherry, NE",Cherry County,NE
+28305,"Custer, NE",Custer County,NE
+28306,"Lincoln, NE",Lincoln County,NE
+28401,Colorado Springs,El Paso County,CO
+28402,"Lincoln, CO",Lincoln County,CO
+28501,"Baca, CO",Baca County,CO
+28502,"Pueblo, CO",Pueblo County,CO
+28503,"Las Animas, CO",Las Animas County,CO
+28504,"Kit Carson, CO",Kit Carson County,CO
+28601,"Decatur, KS",Decatur County,KS
+28602,"Norton, KS",Norton County,KS
+28603,"Phillips, KS",Phillips County,KS
+28604,"Thomas, KS",Thomas County,KS
+28605,"Sherman, KS",Sherman County,KS
+28606,"Cheyenne, KS",Cheyenne County,KS
+28607,"Red Willow, NE",Red Willow County,NE
+28608,"Buffalo, NE",Buffalo County,NE
+28609,"Dawson, NE",Dawson County,NE
+28701,"Chaffee, CO",Chaffee County,CO
+28702,"Garfield, CO",Garfield County,CO
+28703,"Grand, CO",Grand County,CO
+28704,"Albany, WY",Albany County,WY
+28800,"Larimer, CO",Larimer County,CO
+28900,Denver,Denver County,CO
+29001,"Pratt, KS",Pratt County,KS
+29002,"Comanche, KS",Comanche County,KS
+29003,"Ford, KS",Ford County,KS
+29004,"Barton, KS",Barton County,KS
+29005,"Reno, KS",Reno County,KS
+29006,"Ellis, KS",Ellis County,KS
+29007,"Rooks, KS",Rooks County,KS
+29008,"Ness, KS",Ness County,KS
+29101,"Cloud, KS",Cloud County,KS
+29102,"Thayer, NE",Thayer County,NE
+29103,"Mitchell, KS",Mitchell County,KS
+29104,"Saline, KS",Saline County,KS
+29201,"Nemaha, KS",Nemaha County,KS
+29202,"Marshall, KS",Marshall County,KS
+29203,"Riley, KS",Riley County,KS
+29204,"Shawnee, KS",Shawnee County,KS
+29301,"Sedgwick, KS",Sedgwick County,KS
+29302,"Harvey, KS",Harvey County,KS
+29303,"Cowley, KS",Cowley County,KS
+29401,"Franklin, KS",Franklin County,KS
+29402,"Lyon, KS",Lyon County,KS
+29403,"Washington, OK",Washington County,OK
+29501,"Leavenworth, KS",Leavenworth County,KS
+29502,Kansas City,Jackson County,MO
+29503,"Buchanan, MO",Buchanan County,MO
+29504,"Pettis, MO",Pettis County,MO
+29505,"Nodaway, MO",Nodaway County,MO
+29506,"Harrison, MO",Harrison County,MO
+29601,"Boone, MO",Boone County,MO
+29602,"Camden, MO",Camden County,MO
+29700,"Greene, MO",Greene County,MO
+29800,"Taney, MO",Taney County,MO
+29901,"Jasper, MO",Jasper County,MO
+29902,"Vernon, MO",Vernon County,MO
+30000,"Pope, AR",Pope County,AR
+30100,"Sebastian, AR",Sebastian County,AR
+30200,"Muskogee, OK",Muskogee County,OK
+30300,"Benton, AR",Benton County,AR
+30401,"Payne, OK",Payne County,OK
+30402,Tulsa,Tulsa County,OK
+30403,"Okmulgee, OK",Okmulgee County,OK
+30501,"Woodward, OK",Woodward County,OK
+30502,"Garfield, OK",Garfield County,OK
+30601,El Paso,El Paso County,TX
+30602,"Otero, NM",Otero County,NM
+30603,"Sierra, NM",Sierra County,NM
+30604,"Grant, NM",Grant County,NM
+30605,"Culberson, TX",Culberson County,TX
+30701,"Chaves, NM",Chaves County,NM
+30702,"Guadalupe, NM",Guadalupe County,NM
+30801,"Lea, NM",Lea County,NM
+30802,"Lubbock, TX",Lubbock County,TX
+30901,"Curry, NM",Curry County,NM
+30902,"Lamb, TX",Lamb County,TX
+30903,"Randall, TX",Randall County,TX
+30904,"Gray, TX",Gray County,TX
+30905,"Wheeler, TX",Wheeler County,TX
+30906,"Donley, TX",Donley County,TX
+30907,"Motley, TX",Motley County,TX
+30908,"Hale, TX",Hale County,TX
+31001,"Finney, KS",Finney County,KS
+31002,"Grant, KS",Grant County,KS
+31003,"Scott, KS",Scott County,KS
+31004,"Seward, KS",Seward County,KS
+31005,"Ochiltree, TX",Ochiltree County,TX
+31006,"Texas, OK",Texas County,OK
+31007,"Moore, TX",Moore County,TX
+31101,"Victoria, TX",Victoria County,TX
+31102,"Fayette, TX",Fayette County,TX
+31103,"Gonzales, TX",Gonzales County,TX
+31201,Austin,Travis County,TX
+31202,"Burnet, TX",Burnet County,TX
+31301,San Antonio,Bexar County,TX
+31302,"Bee, TX",Bee County,TX
+31303,"Kerr, TX",Kerr County,TX
+31304,"Mason, TX",Mason County,TX
+31401,"Midland, TX",Midland County,TX
+31402,"Reeves, TX",Reeves County,TX
+31403,"Pecos, TX",Pecos County,TX
+31404,"Brewster, TX",Brewster County,TX
+31501,"Zavala, TX",Zavala County,TX
+31502,"Frio, TX",Frio County,TX
+31503,"Webb, TX",Webb County,TX
+31600,McAllen,Hidalgo County,TX
+31700,"Nueces, TX",Nueces County,TX
+31800,"Brazos, TX",Brazos County,TX
+31900,"Brazoria, TX",Brazoria County,TX
+32000,Houston,Harris County,TX
+32100,"Jefferson, TX",Jefferson County,TX
+32201,"Angelina, TX",Angelina County,TX
+32202,"Nacogdoches, TX",Nacogdoches County,TX
+32301,"Tom Green, TX",Tom Green County,TX
+32302,"Runnels, TX",Runnels County,TX
+32303,"Kimble, TX",Kimble County,TX
+32304,"Uvalde, TX",Uvalde County,TX
+32305,"Val Verde, TX",Val Verde County,TX
+32306,"Maverick, TX",Maverick County,TX
+32401,"Howard, TX",Howard County,TX
+32402,"Nolan, TX",Nolan County,TX
+32403,"Scurry, TX",Scurry County,TX
+32501,"Taylor, TX",Taylor County,TX
+32502,"Childress, TX",Childress County,TX
+32503,"Haskell, TX",Haskell County,TX
+32601,"Wichita, TX",Wichita County,TX
+32602,"Young, TX",Young County,TX
+32603,"Baylor, TX",Baylor County,TX
+32604,"Wilbarger, TX",Wilbarger County,TX
+32701,"Brown, TX",Brown County,TX
+32702,"Erath, TX",Erath County,TX
+32801,"McLennan, TX",McLennan County,TX
+32802,"Navarro, TX",Navarro County,TX
+32900,"Bell, TX",Bell County,TX
+33000,Fort Worth,Tarrant County,TX
+33100,Dallas,Dallas County,TX
+33200,"Hunt, TX",Hunt County,TX
+33300,"Smith, TX",Smith County,TX
+33400,"Gregg, TX",Gregg County,TX
+33500,"Bowie, TX",Bowie County,TX
+33601,"Comanche, OK",Comanche County,OK
+33602,"Jackson, OK",Jackson County,OK
+33603,"Tillman, OK",Tillman County,OK
+33700,"Carter, OK",Carter County,OK
+33801,"Custer, OK",Custer County,OK
+33802,"Grady, OK",Grady County,OK
+33803,Oklahoma City,Oklahoma County,OK
+33901,"Pontotoc, OK",Pontotoc County,OK
+33902,"Grayson, TX",Grayson County,TX
+34001,"Garland, AR",Garland County,AR
+34002,"McCurtain, OK",McCurtain County,OK
+34101,"Aleutians East, AK",Aleutians East Borough,AK
+34102,"Anchorage, AK",Anchorage Municipality,AK
+34103,"Chugach, AK",Chugach Census Area,AK
+34104,"Bristol Bay, AK",Bristol Bay Borough,AK
+34105,"Northwest Arctic, AK",Northwest Arctic Borough,AK
+34106,"Nome, AK",Nome Census Area,AK
+34107,"Dillingham, AK",Dillingham Census Area,AK
+34108,"Kodiak Island, AK",Kodiak Island Borough,AK
+34109,"Juneau, AK",Juneau City and Borough,AK
+34110,"Sitka, AK",Sitka City and Borough,AK
+34111,"Ketchikan Gateway, AK",Ketchikan Gateway Borough,AK
+34112,"Bethel, AK",Bethel Census Area,AK
+34113,"North Slope, AK",North Slope Borough,AK
+34114,"Aleutians West, AK",Aleutians West Census Area,AK
+34115,"Fairbanks North Star, AK",Fairbanks North Star Borough,AK
+34201,"Hill, MT",Hill County,MT
+34202,"Glacier, MT",Glacier County,MT
+34203,"Cascade, MT",Cascade County,MT
+34204,"Fergus, MT",Fergus County,MT
+34301,"Park, WY",Park County,WY
+34302,"Washakie, WY",Washakie County,WY
+34303,"Fremont, WY",Fremont County,WY
+34304,"Sheridan, WY",Sheridan County,WY
+34305,"Custer, MT",Custer County,MT
+34306,"Garfield, MT",Garfield County,MT
+34307,"Rosebud, MT",Rosebud County,MT
+34308,"Yellowstone, MT",Yellowstone County,MT
+34309,"Wheatland, MT",Wheatland County,MT
+34401,"Beaverhead, MT",Beaverhead County,MT
+34402,"Gallatin, MT",Gallatin County,MT
+34403,"Lewis and Clark, MT",Lewis and Clark County,MT
+34404,"Silver Bow, MT",Silver Bow County,MT
+34501,"Boundary, ID",Boundary County,ID
+34502,"Lincoln, MT",Lincoln County,MT
+34503,"Flathead, MT",Flathead County,MT
+34504,"Missoula, MT",Missoula County,MT
+34601,"Campbell, WY",Campbell County,WY
+34602,"Carbon, WY",Carbon County,WY
+34603,"Natrona, WY",Natrona County,WY
+34604,"Niobrara, WY",Niobrara County,WY
+34701,Honolulu,Honolulu County,HI
+34702,"Kauai, HI",Kauai County,HI
+34703,"Maui, HI",Maui County,HI
+34801,"San Miguel, NM",San Miguel County,NM
+34802,"Santa Fe, NM",Santa Fe County,NM
+34803,"Quay, NM",Quay County,NM
+34804,"Union, NM",Union County,NM
+34805,"Alamosa, CO",Alamosa County,CO
+34901,Albuquerque,Bernalillo County,NM
+34902,"Socorro, NM",Socorro County,NM
+35001,Phoenix,Maricopa County,AZ
+35002,"Graham, AZ",Graham County,AZ
+35100,Tucson,Pima County,AZ
+35201,"Mesa, CO",Mesa County,CO
+35202,"Gunnison, CO",Gunnison County,CO
+35300,"San Juan, NM",San Juan County,NM
+35401,"Yavapai, AZ",Yavapai County,AZ
+35402,"Montezuma, CO",Montezuma County,CO
+35500,"Navajo, AZ",Navajo County,AZ
+35600,"Hawaii, HI",Hawaii County,HI
+35701,"Twin Falls, ID",Twin Falls County,ID
+35702,"Cassia, ID",Cassia County,ID
+35801,Boise,Ada County,ID
+35802,"Malheur, OR",Malheur County,OR
+35803,"Valley, ID",Valley County,ID
+35901,"Washington, UT",Washington County,UT
+35902,"Sanpete, UT",Sanpete County,UT
+35903,"Grand, UT",Grand County,UT
+35904,"Sevier, UT",Sevier County,UT
+35905,"Wayne, UT",Wayne County,UT
+36000,"Utah, UT",Utah County,UT
+36100,Salt Lake City,Salt Lake County,UT
+36200,"Cache, UT",Cache County,UT
+36301,"Bonneville, ID",Bonneville County,ID
+36302,"Lemhi, ID",Lemhi County,ID
+36303,"Teton, WY",Teton County,WY
+36401,"Routt, CO",Routt County,CO
+36402,"Uintah, UT",Uintah County,UT
+36403,"Caribou, ID",Caribou County,ID
+36404,"Sweetwater, WY",Sweetwater County,WY
+36501,"Klamath, OR",Klamath County,OR
+36502,"Harney, OR",Harney County,OR
+36503,"Lake, OR",Lake County,OR
+36600,"Shasta, CA",Shasta County,CA
+36700,"Humboldt, CA",Humboldt County,CA
+36800,"Jackson, OR",Jackson County,OR
+36901,"Del Norte, CA",Del Norte County,CA
+36902,"Douglas, OR",Douglas County,OR
+37000,"Stanislaus, CA",Stanislaus County,CA
+37100,Bakersfield,Kern County,CA
+37200,Fresno,Fresno County,CA
+37300,"Butte, CA",Butte County,CA
+37400,Sacramento,Sacramento County,CA
+37500,San Jose,Santa Clara County,CA
+37601,"Elko, NV",Elko County,NV
+37602,"Humboldt, NV",Humboldt County,NV
+37603,"Plumas, CA",Plumas County,CA
+37604,"Washoe, NV",Washoe County,NV
+37700,"Sonoma, CA",Sonoma County,CA
+37800,San Francisco,Alameda County,CA
+37901,Las Vegas,Clark County,NV
+37902,"Mineral, NV",Mineral County,NV
+37903,"Inyo, CA",Inyo County,CA
+38000,San Diego,San Diego County,CA
+38100,"Yuma, AZ",Yuma County,AZ
+38200,"Santa Barbara, CA",Santa Barbara County,CA
+38300,Los Angeles,Los Angeles County,CA
+38401,"Nez Perce, ID",Nez Perce County,ID
+38402,"Whitman, WA",Whitman County,WA
+38501,"Grant, WA",Grant County,WA
+38502,"Chelan, WA",Chelan County,WA
+38601,Spokane,Spokane County,WA
+38602,"Stevens, WA",Stevens County,WA
+38700,"Cowlitz, WA",Cowlitz County,WA
+38801,Portland OR,Multnomah County,OR
+38802,"Wasco, OR",Wasco County,OR
+38901,Eugene,Lane County,OR
+38902,"Lincoln, OR",Lincoln County,OR
+39000,"Yakima, WA",Yakima County,WA
+39100,"Benton, WA",Benton County,WA
+39201,"Union, OR",Union County,OR
+39202,"Wallowa, OR",Wallowa County,OR
+39203,"Deschutes, OR",Deschutes County,OR
+39204,"Gilliam, OR",Gilliam County,OR
+39205,"Grant, OR",Grant County,OR
+39301,"San Juan, WA",San Juan County,WA
+39302,"Whatcom, WA",Whatcom County,WA
+39303,"Clallam, WA",Clallam County,WA
+39400,Seattle,King County,WA
